@@ -1,10 +1,10 @@
-# Privacy policy: Someone New
+# Privacy policy: Kilin
 
 Last updated: 28 December 2026. *Tiếng Việt ở bên dưới.*
 
-Someone New: Daily Biography (Android package `com.goodlife.story`) is made by GoodLife. There is no account, and we do not ask for your name, email address or contacts. We run no server that collects data about you.
+Kilin: Meet Someone New (Android package `com.goodlife.story`) is made by GoodLife. There is no account, and we do not ask for your name, email address or contacts. We run no server that collects data about you.
 
-**What stays on your phone.** The stories you have opened and finished, your language and your answers about reminders and ads. Uninstalling the app deletes them. Reminders are planned on the phone itself.
+**What stays on your phone.** The stories you have opened and finished, the days on which you read (your streak), your language and your answers about reminders and ads. Uninstalling the app deletes them. Reminders are planned on the phone itself.
 
 **New stories.** The app downloads stories and photos from the public repository `hoangnh29/story-content`, through jsDelivr or GitHub. Like any website, these services see your IP address and what is downloaded. Which stories you read is not sent to them, only which files the app fetches. See the policies of [jsDelivr](https://www.jsdelivr.com/terms/privacy-policy) and [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
@@ -18,13 +18,13 @@ Someone New: Daily Biography (Android package `com.goodlife.story`) is made by G
 
 ---
 
-# Chính sách quyền riêng tư: Mỗi Ngày Một Người
+# Chính sách quyền riêng tư: Kilin
 
 Cập nhật: 28/12/2026.
 
-Mỗi Ngày Một Người (mã ứng dụng Android `com.goodlife.story`) do GoodLife làm. App không có tài khoản, không hỏi tên, email hay danh bạ của bạn. Chúng tôi không có máy chủ nào thu thập dữ liệu về bạn.
+Kilin: Mỗi Ngày Một Người (mã ứng dụng Android `com.goodlife.story`) do GoodLife làm. App không có tài khoản, không hỏi tên, email hay danh bạ của bạn. Chúng tôi không có máy chủ nào thu thập dữ liệu về bạn.
 
-**Những gì nằm lại trên máy bạn.** Các truyện bạn đã mở và đọc xong, ngôn ngữ, câu trả lời của bạn về nhắc nhở và quảng cáo. Gỡ app là xoá hết. Lời nhắc được hẹn ngay trên máy.
+**Những gì nằm lại trên máy bạn.** Các truyện bạn đã mở và đọc xong, những ngày bạn có đọc (streak), ngôn ngữ, câu trả lời của bạn về nhắc nhở và quảng cáo. Gỡ app là xoá hết. Lời nhắc được hẹn ngay trên máy.
 
 **Truyện mới.** App tải truyện và ảnh từ kho công khai `hoangnh29/story-content`, qua jsDelivr hoặc GitHub. Như mọi trang web, các dịch vụ này thấy địa chỉ IP của bạn và file được tải. App không gửi cho họ việc bạn đọc truyện nào, họ chỉ thấy app lấy file nào. Xem chính sách của [jsDelivr](https://www.jsdelivr.com/terms/privacy-policy) và [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
