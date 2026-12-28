@@ -1,6 +1,6 @@
 # Story content
 
-Stories and photos for the app Story, in English and Vietnamese.
+Stories and photos for the app Someone New: Daily Biography, in English and Vietnamese.
 `v2/stories.json` names the sources of every story and the author, licence and
 origin of every photo. Photos were cropped and converted to black and white.
 
