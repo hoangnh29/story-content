@@ -22,7 +22,7 @@ Kilin: Learn from Someone New (Android package `com.goodlife.story`) is made by 
 
 Cập nhật: 28/12/2026.
 
-Kilin: Học Từ Người Mới (mã ứng dụng Android `com.goodlife.story`) do GoodLife làm. App không có tài khoản, không hỏi tên, email hay danh bạ của bạn. Chúng tôi không có máy chủ nào thu thập dữ liệu về bạn.
+Kilin: Mỗi Ngày Học Một Người (mã ứng dụng Android `com.goodlife.story`) do GoodLife làm. App không có tài khoản, không hỏi tên, email hay danh bạ của bạn. Chúng tôi không có máy chủ nào thu thập dữ liệu về bạn.
 
 **Những gì nằm lại trên máy bạn.** Các truyện bạn đã mở và đọc xong, những ngày bạn có đọc (streak), ngôn ngữ, câu trả lời của bạn về nhắc nhở và quảng cáo. Gỡ app là xoá hết. Lời nhắc được hẹn ngay trên máy.
 
