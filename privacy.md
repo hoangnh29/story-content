@@ -2,7 +2,7 @@
 
 Last updated: 28 December 2026. *Tiếng Việt ở bên dưới.*
 
-Kilin: Meet Someone New (Android package `com.goodlife.story`) is made by GoodLife. There is no account, and we do not ask for your name, email address or contacts. We run no server that collects data about you.
+Kilin: Learn from Someone New (Android package `com.goodlife.story`) is made by GoodLife. There is no account, and we do not ask for your name, email address or contacts. We run no server that collects data about you.
 
 **What stays on your phone.** The stories you have opened and finished, the days on which you read (your streak), your language and your answers about reminders and ads. Uninstalling the app deletes them. Reminders are planned on the phone itself.
 
@@ -22,7 +22,7 @@ Kilin: Meet Someone New (Android package `com.goodlife.story`) is made by GoodLi
 
 Cập nhật: 28/12/2026.
 
-Kilin: Mỗi Ngày Một Người (mã ứng dụng Android `com.goodlife.story`) do GoodLife làm. App không có tài khoản, không hỏi tên, email hay danh bạ của bạn. Chúng tôi không có máy chủ nào thu thập dữ liệu về bạn.
+Kilin: Học Từ Người Mới (mã ứng dụng Android `com.goodlife.story`) do GoodLife làm. App không có tài khoản, không hỏi tên, email hay danh bạ của bạn. Chúng tôi không có máy chủ nào thu thập dữ liệu về bạn.
 
 **Những gì nằm lại trên máy bạn.** Các truyện bạn đã mở và đọc xong, những ngày bạn có đọc (streak), ngôn ngữ, câu trả lời của bạn về nhắc nhở và quảng cáo. Gỡ app là xoá hết. Lời nhắc được hẹn ngay trên máy.
 
