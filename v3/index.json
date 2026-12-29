@@ -1,4 +1,42 @@
 {
  "schemaVersion": 1,
- "packs": []
+ "packs": [
+  {
+   "id": "2027-02",
+   "version": 3,
+   "file": "2027-02-3.zip",
+   "stories": [
+    "corazon-aquino",
+    "shakira",
+    "elizabeth-blackwell",
+    "cristiano-ronaldo",
+    "babe-ruth",
+    "john-deere",
+    "dmitri-mendeleev",
+    "jules-verne",
+    "mark-spitz",
+    "lee-byung-chul",
+    "charles-darwin",
+    "chuck-yeager",
+    "frederick-douglass",
+    "ernest-shackleton",
+    "galileo-galilei",
+    "john-mcenroe",
+    "thomas-watson",
+    "enzo-ferrari",
+    "roberto-baggio",
+    "nicolaus-copernicus",
+    "rihanna",
+    "barbara-jordan",
+    "michael-dell",
+    "phil-knight",
+    "pierre-auguste-renoir",
+    "levi-strauss",
+    "victor-hugo",
+    "john-steinbeck",
+    "ellen-macarthur",
+    "lise-meitner"
+   ]
+  }
+ ]
 }
