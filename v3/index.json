@@ -1,13 +1,4 @@
 {
  "schemaVersion": 1,
- "packs": [
-  {
-   "id": "2026-12",
-   "version": 3,
-   "file": "2026-12-3.zip",
-   "stories": [
-    "marie-curie"
-   ]
-  }
- ]
+ "packs": []
 }
