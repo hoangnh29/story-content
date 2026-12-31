@@ -2,7 +2,7 @@
 
 Last updated: 31 December 2026. *Tiếng Việt ở bên dưới.*
 
-Kilin: Learn from Someone New (Android package `com.goodlife.kilin`) is made by GoodLife. You can read everything without an account. Signing in is your choice, and only then is anything about your reading saved outside your phone.
+Kilin: Daily Biographies (Android package `com.goodlife.kilin`) is made by GoodLife. You can read everything without an account. Signing in is your choice, and only then is anything about your reading saved outside your phone.
 
 **What stays on your phone.** The stories you have opened and finished, the things you have opened in the workshop of inventions, the days on which you read (your streak), your language and your answers about reminders and ads. Uninstalling the app deletes them from the phone. If backup is on in Android, Google keeps a copy in your own backup. Reminders are planned on the phone itself.
 
@@ -26,7 +26,7 @@ Kilin: Learn from Someone New (Android package `com.goodlife.kilin`) is made by 
 
 Cập nhật: 31/12/2026.
 
-Kilin: Mỗi Ngày Học Một Người (mã ứng dụng Android `com.goodlife.kilin`) do GoodLife làm. Bạn đọc được mọi thứ mà không cần tài khoản. Đăng nhập hay không là do bạn chọn, và chỉ khi đó việc đọc của bạn mới được lưu ra ngoài máy.
+Kilin: Tiểu Sử Danh Nhân (mã ứng dụng Android `com.goodlife.kilin`) do GoodLife làm. Bạn đọc được mọi thứ mà không cần tài khoản. Đăng nhập hay không là do bạn chọn, và chỉ khi đó việc đọc của bạn mới được lưu ra ngoài máy.
 
 **Những gì nằm lại trên máy bạn.** Các truyện bạn đã mở và đọc xong, các món bạn đã mở trong Xưởng phát minh, những ngày bạn có đọc (streak), ngôn ngữ, câu trả lời của bạn về nhắc nhở và quảng cáo. Gỡ app là xoá hết khỏi máy. Nếu bạn bật sao lưu của Android, Google giữ một bản trong phần sao lưu của chính bạn. Lời nhắc được hẹn ngay trên máy.
 
