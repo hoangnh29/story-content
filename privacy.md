@@ -1,6 +1,6 @@
 # Privacy policy: Kilin
 
-Last updated: 31 December 2026. *Tiếng Việt ở bên dưới.*
+Last updated: 1 January 2027. *Tiếng Việt ở bên dưới.*
 
 Kilin: Daily Biographies (Android package `com.goodlife.kilin`) is made by GoodLife. You can read everything without an account. Signing in is your choice, and only then is anything about your reading saved outside your phone.
 
@@ -10,7 +10,7 @@ Kilin: Daily Biographies (Android package `com.goodlife.kilin`) is made by GoodL
 
 **Deleting your account.** In the app, tap your name or picture at the top right of the home screen, then "Delete my account". If you signed in more than a few minutes ago, Google first asks you to choose your account again. Your account and the progress saved online are deleted at once; what is on the phone stays until you uninstall the app. Without the app, write to goodlife126126@gmail.com from the address you signed in with, and we delete both within 30 days.
 
-**New stories.** The app downloads stories and photos from the public repository `hoangnh29/story-content`, through Cloudflare, jsDelivr or GitHub. Like any website, these services see your IP address and what is downloaded. Which stories you read is not sent to them, only which files the app fetches. See the policies of [Cloudflare](https://www.cloudflare.com/privacypolicy/), [jsDelivr](https://www.jsdelivr.com/terms/privacy-policy) and [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+**New stories.** The app downloads stories and photos from our server on Cloudflare. Like any website, Cloudflare sees your IP address and what is downloaded. Which stories you read is not sent to it, only which files the app fetches. See the [policy of Cloudflare](https://www.cloudflare.com/privacypolicy/).
 
 **Ads.** The app shows ads from Google AdMob. Google collects and shares your IP address (which can show your approximate location), how you interact with the app and its ads, diagnostic information such as crash logs, and identifiers of the device such as the advertising ID. It uses them for advertising, analytics and fraud prevention, and sends them encrypted. See [how Google uses this information](https://policies.google.com/technologies/partner-sites).
 
@@ -24,7 +24,7 @@ Kilin: Daily Biographies (Android package `com.goodlife.kilin`) is made by GoodL
 
 # Chính sách quyền riêng tư: Kilin
 
-Cập nhật: 31/12/2026.
+Cập nhật: 01/01/2027.
 
 Kilin: Tiểu Sử Danh Nhân (mã ứng dụng Android `com.goodlife.kilin`) do GoodLife làm. Bạn đọc được mọi thứ mà không cần tài khoản. Đăng nhập hay không là do bạn chọn, và chỉ khi đó việc đọc của bạn mới được lưu ra ngoài máy.
 
@@ -34,7 +34,7 @@ Kilin: Tiểu Sử Danh Nhân (mã ứng dụng Android `com.goodlife.kilin`) do
 
 **Xoá tài khoản.** Trong app, chạm tên hoặc ảnh của bạn ở góc trên bên phải trang chủ, rồi "Xóa tài khoản". Nếu bạn đăng nhập đã lâu hơn vài phút, Google sẽ yêu cầu bạn chọn lại tài khoản trước. Tài khoản và hành trình lưu trên mạng bị xoá ngay; những gì trên máy còn đó tới khi bạn gỡ app. Nếu không còn app, viết cho goodlife126126@gmail.com từ chính email bạn đã đăng nhập, chúng tôi xoá cả hai trong vòng 30 ngày.
 
-**Truyện mới.** App tải truyện và ảnh từ kho công khai `hoangnh29/story-content`, qua Cloudflare, jsDelivr hoặc GitHub. Như mọi trang web, các dịch vụ này thấy địa chỉ IP của bạn và file được tải. App không gửi cho họ việc bạn đọc truyện nào, họ chỉ thấy app lấy file nào. Xem chính sách của [Cloudflare](https://www.cloudflare.com/privacypolicy/), [jsDelivr](https://www.jsdelivr.com/terms/privacy-policy) và [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
+**Truyện mới.** App tải truyện và ảnh từ máy chủ của chúng tôi trên Cloudflare. Như mọi trang web, Cloudflare thấy địa chỉ IP của bạn và file được tải. App không gửi cho họ việc bạn đọc truyện nào, họ chỉ thấy app lấy file nào. Xem [chính sách của Cloudflare](https://www.cloudflare.com/privacypolicy/).
 
 **Quảng cáo.** App hiện quảng cáo của Google AdMob. Google thu thập và chia sẻ địa chỉ IP (có thể cho biết vị trí gần đúng), cách bạn tương tác với app và quảng cáo, thông tin chẩn đoán như nhật ký lỗi, và mã nhận dạng thiết bị như mã quảng cáo. Google dùng chúng cho quảng cáo, phân tích và chống gian lận, và mã hoá khi gửi đi. Xem [cách Google dùng thông tin này](https://policies.google.com/technologies/partner-sites?hl=vi).
 
